@@ -1,0 +1,17 @@
+:root{
+  --bg:#071016;
+  --panel:#0f1720;
+  --font: "Inter", Arial, sans-serif;
+  --text:#e6eef2;
+}
+body { margin:0; font-family:var(--font); background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased;}
+.app { max-width:1100px; margin:20px auto; padding:12px; }
+header { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+header h1 { margin:0; font-size:20px; }
+.controls { display:flex; gap:8px; align-items:center; }
+#board { width:480px; max-width:90vw; margin: 18px auto; border-radius:12px; padding:8px; background:linear-gradient(180deg,#0f1720,#071016); height:480px;}
+main { display:flex; gap:16px; align-items:flex-start; justify-content:center; }
+.panel { width:320px; background:rgba(255,255,255,0.03); padding:12px; border-radius:10px; }
+.panel h2 { margin-top:0; }
+.pgn { max-height:120px; overflow:auto; font-size:12px; background:rgba(0,0,0,0.15); padding:6px; border-radius:6px; }
+footer { text-align:center; margin-top:12px; opacity:0.7; }
